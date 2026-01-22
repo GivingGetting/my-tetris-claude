@@ -1,0 +1,124 @@
+.game-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.game-board {
+  border: 3px solid #3a3a5a;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.2);
+}
+
+.game-board canvas {
+  display: block;
+}
+
+.game-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 150px;
+}
+
+.game-info {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-item label {
+  color: #888;
+}
+
+.info-item span {
+  font-weight: bold;
+  font-size: 18px;
+  color: #00d4ff;
+}
+
+.next-piece {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.next-piece label {
+  display: block;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.next-piece canvas {
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.game-controls button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #00d4ff, #00ff88);
+  color: #1a1a2e;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.game-controls button:hover {
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+}
+
+.game-instructions {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.game-instructions h4 {
+  color: #888;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.game-instructions ul {
+  list-style: none;
+  font-size: 13px;
+}
+
+.game-instructions li {
+  margin-bottom: 6px;
+  color: #aaa;
+}
+
+.game-instructions kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  background: #2a2a4a;
+  border-radius: 3px;
+  font-size: 11px;
+  margin-right: 5px;
+}
+
+.login-prompt {
+  padding: 15px;
+  background: rgba(255, 165, 0, 0.1);
+  border: 1px solid rgba(255, 165, 0, 0.3);
+  border-radius: 8px;
+  color: #ffa500;
+  font-size: 13px;
+  text-align: center;
+}

@@ -1,0 +1,93 @@
+.auth-container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00d4ff;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+}
+
+.error-message {
+  background: rgba(255, 68, 68, 0.1);
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  color: #ff4444;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.success-message {
+  background: rgba(0, 255, 136, 0.1);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  color: #00ff88;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.auth-container > button,
+.auth-container form button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #00d4ff, #00ff88);
+  color: #1a1a2e;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.auth-container > button:hover,
+.auth-container form button[type="submit"]:hover {
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+}
+
+.auth-container > button:disabled,
+.auth-container form button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #888;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  background: none;
+  color: #00d4ff;
+  text-decoration: underline;
+  padding: 0;
+  margin-left: 5px;
+}
+
+.auth-switch button:hover {
+  color: #00ff88;
+  transform: none;
+}

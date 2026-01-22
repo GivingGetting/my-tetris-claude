@@ -1,0 +1,118 @@
+.stats-container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  max-width: 700px;
+}
+
+.stats-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00d4ff;
+}
+
+.stats-container h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #aaa;
+  font-size: 16px;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+.error {
+  color: #ff4444;
+}
+
+.stats-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-card label {
+  display: block;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.stat-card span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.stat-card span.highlight {
+  color: #00ff88;
+}
+
+.no-games {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+.games-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.games-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.games-list th,
+.games-list td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.games-list th {
+  color: #888;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.games-list td {
+  color: #ccc;
+}
+
+.games-list td.score {
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+.games-list tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.back-btn {
+  display: block;
+  width: 100%;
+  margin-top: 30px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
